@@ -79,70 +79,70 @@ The global serverless, edge computing, and high-performance application runtime 
 
 ## 🛠️ Open-Source GitHub Projects (Sorted by Stars)
 
-- **[Node.js (`nodejs/node`)](https://github.com/nodejs/node)** [![GitHub stars](https://img.shields.io/github/stars/nodejs/node?style=social&color=white)](https://github.com/nodejs/node/stargazers)  
+- **[Node.js (`nodejs/node`)](https://github.com/nodejs/node)** [![GitHub_Stars](https://img.shields.io/github/stars/nodejs/node?style=social&color=white)](https://github.com/nodejs/node/stargazers)  
   MIT-licensed cross-platform JavaScript runtime built on Google's V8 JIT engine and `libuv` event loop featuring native TypeScript type-stripping, WASI support, and single-executable applications.
 
-- **[Deno (`denoland/deno`)](https://github.com/denoland/deno)** [![GitHub stars](https://img.shields.io/github/stars/denoland/deno?style=social&color=white)](https://github.com/denoland/deno/stargazers)  
+- **[Deno (`denoland/deno`)](https://github.com/denoland/deno)** [![GitHub_Stars](https://img.shields.io/github/stars/denoland/deno?style=social&color=white)](https://github.com/denoland/deno/stargazers)  
   MIT-licensed modern, secure-by-default JavaScript, TypeScript, and WebAssembly runtime written in Rust on V8 featuring native TypeScript execution, Node compatibility, and single-binary compilation.
 
-- **[Bun (`oven-sh/bun`)](https://github.com/oven-sh/bun)** [![GitHub stars](https://img.shields.io/github/stars/oven-sh/bun?style=social&color=white)](https://github.com/oven-sh/bun/stargazers)  
+- **[Bun (`oven-sh/bun`)](https://github.com/oven-sh/bun)** [![GitHub_Stars](https://img.shields.io/github/stars/oven-sh/bun?style=social&color=white)](https://github.com/oven-sh/bun/stargazers)  
   MIT-licensed all-in-one JavaScript and TypeScript runtime, bundler, test runner, and package manager built from scratch in Zig on JavaScriptCore for ultra-fast startup and I/O throughput.
 
-- **[Zig (`ziglang/zig`)](https://github.com/ziglang/zig)** [![GitHub stars](https://img.shields.io/github/stars/ziglang/zig?style=social&color=white)](https://github.com/ziglang/zig/stargazers)  
+- **[Zig (`ziglang/zig`)](https://github.com/ziglang/zig)** [![GitHub_Stars](https://img.shields.io/github/stars/ziglang/zig?style=social&color=white)](https://github.com/ziglang/zig/stargazers)  
   MIT-licensed general-purpose programming language and toolchain for maintaining robust, optimal, and reusable software with zero hidden control flow and native C/C++ cross-compilation.
 
-- **[LLVM Project (`llvm/llvm-project`)](https://github.com/llvm/llvm-project)** [![GitHub stars](https://img.shields.io/github/stars/llvm/llvm-project?style=social&color=white)](https://github.com/llvm/llvm-project/stargazers)  
+- **[LLVM Project (`llvm/llvm-project`)](https://github.com/llvm/llvm-project)** [![GitHub_Stars](https://img.shields.io/github/stars/llvm/llvm-project?style=social&color=white)](https://github.com/llvm/llvm-project/stargazers)  
   Apache-2.0 with LLVM Exception foundational modular compiler and toolchain infrastructure (`Clang`, `LLD`, `MLIR`, `LLDB`) powering Rust, Swift, Julia, Zig, and modern JIT/AOT compilers.
 
-- **[V8 (`v8/v8`)](https://github.com/v8/v8)** [![GitHub stars](https://img.shields.io/github/stars/v8/v8?style=social&color=white)](https://github.com/v8/v8/stargazers)  
+- **[V8 (`v8/v8`)](https://github.com/v8/v8)** [![GitHub_Stars](https://img.shields.io/github/stars/v8/v8?style=social&color=white)](https://github.com/v8/v8/stargazers)  
   BSD-3-Clause Google's high-performance open-source JavaScript and WebAssembly engine written in C++, powering Chrome, Node.js, Deno, and Cloudflare Workers.
 
-- **[GraalVM Community Edition (`oracle/graal`)](https://github.com/oracle/graal)** [![GitHub stars](https://img.shields.io/github/stars/oracle/graal?style=social&color=white)](https://github.com/oracle/graal/stargazers)  
+- **[GraalVM Community Edition (`oracle/graal`)](https://github.com/oracle/graal)** [![GitHub_Stars](https://img.shields.io/github/stars/oracle/graal?style=social&color=white)](https://github.com/oracle/graal/stargazers)  
   GPL-2.0 with Classpath Exception high-performance polyglot VM and Native Image AOT compiler compiling Java, Kotlin, Scala, JavaScript, Python, and Ruby into standalone native binaries with instant startup.
 
-- **[Wasmer (`wasmerio/wasmer`)](https://github.com/wasmerio/wasmer)** [![GitHub stars](https://img.shields.io/github/stars/wasmerio/wasmer?style=social&color=white)](https://github.com/wasmerio/wasmer/stargazers)  
+- **[Wasmer (`wasmerio/wasmer`)](https://github.com/wasmerio/wasmer)** [![GitHub_Stars](https://img.shields.io/github/stars/wasmerio/wasmer?style=social&color=white)](https://github.com/wasmerio/wasmer/stargazers)  
   MIT-licensed ultra-fast WebAssembly runtime supporting multiple compiler backends (Cranelift, LLVM, Singlepass) and WASIX for running server-side Wasm containers across any OS or architecture.
 
-- **[Wasmtime (`bytecodealliance/wasmtime`)](https://github.com/bytecodealliance/wasmtime)** [![GitHub stars](https://img.shields.io/github/stars/bytecodealliance/wasmtime?style=social&color=white)](https://github.com/bytecodealliance/wasmtime/stargazers)  
+- **[Wasmtime (`bytecodealliance/wasmtime`)](https://github.com/bytecodealliance/wasmtime)** [![GitHub_Stars](https://img.shields.io/github/stars/bytecodealliance/wasmtime?style=social&color=white)](https://github.com/bytecodealliance/wasmtime/stargazers)  
   Apache-2.0 Bytecode Alliance standalone JIT/AOT WebAssembly and WASI runtime written in Rust powered by the Cranelift code generator for near-native speed and capability-based sandboxing.
 
-- **[.NET Runtime (`dotnet/runtime`)](https://github.com/dotnet/runtime)** [![GitHub stars](https://img.shields.io/github/stars/dotnet/runtime?style=social&color=white)](https://github.com/dotnet/runtime/stargazers)  
+- **[.NET Runtime (`dotnet/runtime`)](https://github.com/dotnet/runtime)** [![GitHub_Stars](https://img.shields.io/github/stars/dotnet/runtime?style=social&color=white)](https://github.com/dotnet/runtime/stargazers)  
   MIT-licensed cross-platform .NET runtime featuring CoreCLR, RyuJIT, and Native AOT compilation for high-throughput cloud microservices and low-latency workloads.
 
-- **[QuickJS (`bellard/quickjs`)](https://github.com/bellard/quickjs)** [![GitHub stars](https://img.shields.io/github/stars/bellard/quickjs?style=social&color=white)](https://github.com/bellard/quickjs/stargazers)  
+- **[QuickJS (`bellard/quickjs`)](https://github.com/bellard/quickjs)** [![GitHub_Stars](https://img.shields.io/github/stars/bellard/quickjs?style=social&color=white)](https://github.com/bellard/quickjs/stargazers)  
   MIT-licensed small and embeddable JavaScript engine supporting ES2023 specifications, designed for instant microsecond startup in serverless functions, IoT, and plugin sandboxes.
 
-- **[WasmEdge (`WasmEdge/WasmEdge`)](https://github.com/WasmEdge/WasmEdge)** [![GitHub stars](https://img.shields.io/github/stars/WasmEdge/WasmEdge?style=social&color=white)](https://github.com/WasmEdge/WasmEdge/stargazers)  
+- **[WasmEdge (`WasmEdge/WasmEdge`)](https://github.com/WasmEdge/WasmEdge)** [![GitHub_Stars](https://img.shields.io/github/stars/WasmEdge/WasmEdge?style=social&color=white)](https://github.com/WasmEdge/WasmEdge/stargazers)  
   CNCF sandbox Apache-2.0 lightweight, high-performance WebAssembly runtime written in C++ optimized for cloud-native microservices, edge AI inference, and Docker/Kubernetes integration.
 
-- **[LLRT (`awslabs/llrt`)](https://github.com/awslabs/llrt)** [![GitHub stars](https://img.shields.io/github/stars/awslabs/llrt?style=social&color=white)](https://github.com/awslabs/llrt/stargazers)  
+- **[LLRT (`awslabs/llrt`)](https://github.com/awslabs/llrt)** [![GitHub_Stars](https://img.shields.io/github/stars/awslabs/llrt?style=social&color=white)](https://github.com/awslabs/llrt/stargazers)  
   Apache-2.0 AWS Labs Low Latency Runtime built on QuickJS and Rust, offering up to 10x faster startup and 2x lower cost for serverless JavaScript workloads.
 
-- **[Fermyon Spin (`fermyon/spin`)](https://github.com/fermyon/spin)** [![GitHub stars](https://img.shields.io/github/stars/fermyon/spin?style=social&color=white)](https://github.com/fermyon/spin/stargazers)  
+- **[Fermyon Spin (`fermyon/spin`)](https://github.com/fermyon/spin)** [![GitHub_Stars](https://img.shields.io/github/stars/fermyon/spin?style=social&color=white)](https://github.com/fermyon/spin/stargazers)  
   CNCF sandbox Apache-2.0 open-source developer tool and runtime for building and running event-driven WebAssembly microservices with sub-millisecond cold starts.
 
-- **[wazero (`tetratelabs/wazero`)](https://github.com/tetratelabs/wazero)** [![GitHub stars](https://img.shields.io/github/stars/tetratelabs/wazero?style=social&color=white)](https://github.com/tetratelabs/wazero/stargazers)  
+- **[wazero (`tetratelabs/wazero`)](https://github.com/tetratelabs/wazero)** [![GitHub_Stars](https://img.shields.io/github/stars/tetratelabs/wazero?style=social&color=white)](https://github.com/tetratelabs/wazero/stargazers)  
   Apache-2.0 zero-dependency WebAssembly runtime written in pure Go allowing Go applications to embed and execute Wasm modules without CGo overhead.
 
-- **[LuaJIT (`LuaJIT/LuaJIT`)](https://github.com/LuaJIT/LuaJIT)** [![GitHub stars](https://img.shields.io/github/stars/LuaJIT/LuaJIT?style=social&color=white)](https://github.com/LuaJIT/LuaJIT/stargazers)  
+- **[LuaJIT (`LuaJIT/LuaJIT`)](https://github.com/LuaJIT/LuaJIT)** [![GitHub_Stars](https://img.shields.io/github/stars/LuaJIT/LuaJIT?style=social&color=white)](https://github.com/LuaJIT/LuaJIT/stargazers)  
   MIT-licensed legendary tracing Just-In-Time compiler for Lua renowned for nanosecond C FFI calls and powering OpenResty, Kong Gateway, and high-frequency network proxies.
 
-- **[Eclipse OpenJ9 (`eclipse-openj9/openj9`)](https://github.com/eclipse-openj9/openj9)** [![GitHub stars](https://img.shields.io/github/stars/eclipse-openj9/openj9?style=social&color=white)](https://github.com/eclipse-openj9/openj9/stargazers)  
+- **[Eclipse OpenJ9 (`eclipse-openj9/openj9`)](https://github.com/eclipse-openj9/openj9)** [![GitHub_Stars](https://img.shields.io/github/stars/eclipse-openj9/openj9?style=social&color=white)](https://github.com/eclipse-openj9/openj9/stargazers)  
   EPL-2.0 / Apache-2.0 high-performance enterprise JVM engineered for low memory footprint, fast startup via Shared Classes Cache (SCC), and balanced throughput in containerized cloud environments.
 
-- **[Codon (`exaloop/codon`)](https://github.com/exaloop/codon)** [![GitHub stars](https://img.shields.io/github/stars/exaloop/codon?style=social&color=white)](https://github.com/exaloop/codon/stargazers)  
+- **[Codon (`exaloop/codon`)](https://github.com/exaloop/codon)** [![GitHub_Stars](https://img.shields.io/github/stars/exaloop/codon?style=social&color=white)](https://github.com/exaloop/codon/stargazers)  
   BSL-1.1 high-performance, zero-overhead Python compiler compiling Python code ahead-of-time to native machine code via LLVM without the Global Interpreter Lock (GIL).
 
-- **[Eclipse Temurin (`adoptium/temurin-build`)](https://github.com/adoptium/temurin-build)** [![GitHub stars](https://img.shields.io/github/stars/adoptium/temurin-build?style=social&color=white)](https://github.com/adoptium/temurin-build/stargazers)  
+- **[Eclipse Temurin (`adoptium/temurin-build`)](https://github.com/adoptium/temurin-build)** [![GitHub_Stars](https://img.shields.io/github/stars/adoptium/temurin-build?style=social&color=white)](https://github.com/adoptium/temurin-build/stargazers)  
   GPL-2.0 with Classpath Exception vendor-neutral, TCK-certified OpenJDK binaries maintained by the Eclipse Adoptium Working Group across Linux, Windows, macOS, x64, and ARM64.
 
-- **[JetBrains Runtime (`JetBrains/JetBrainsRuntime`)](https://github.com/JetBrains/JetBrainsRuntime)** [![GitHub stars](https://img.shields.io/github/stars/JetBrains/JetBrainsRuntime?style=social&color=white)](https://github.com/JetBrains/JetBrainsRuntime/stargazers)  
+- **[JetBrains Runtime (`JetBrains/JetBrainsRuntime`)](https://github.com/JetBrains/JetBrainsRuntime)** [![GitHub_Stars](https://img.shields.io/github/stars/JetBrains/JetBrainsRuntime?style=social&color=white)](https://github.com/JetBrains/JetBrainsRuntime/stargazers)  
   JetBrains' open-source OpenJDK fork featuring enhanced JCEF browser embedding, DCEVM hot-swap, and HiDPI font rendering.
 
-- **[Amazon Corretto OpenJDK (`corretto/corretto-21`)](https://github.com/corretto/corretto-21)** [![GitHub stars](https://img.shields.io/github/stars/corretto/corretto-21?style=social&color=white)](https://github.com/corretto/corretto-21/stargazers)  
+- **[Amazon Corretto OpenJDK (`corretto/corretto-21`)](https://github.com/corretto/corretto-21)** [![GitHub_Stars](https://img.shields.io/github/stars/corretto/corretto-21?style=social&color=white)](https://github.com/corretto/corretto-21/stargazers)  
   AWS's open-source OpenJDK patches backporting cryptographic, garbage-collection, and ARM64 performance improvements.
 
-- **[PyPy (`pypy/pypy`)](https://github.com/pypy/pypy)** [![GitHub stars](https://img.shields.io/github/stars/pypy/pypy?style=social&color=white)](https://github.com/pypy/pypy/stargazers)  
+- **[PyPy (`pypy/pypy`)](https://github.com/pypy/pypy)** [![GitHub_Stars](https://img.shields.io/github/stars/pypy/pypy?style=social&color=white)](https://github.com/pypy/pypy/stargazers)  
   MIT-licensed fast, compliant alternative implementation of Python featuring a Tracing Just-In-Time (JIT) compiler that accelerates long-running CPU-bound Python workloads by 4x–10x.
 
 ## ⭐ Star History
