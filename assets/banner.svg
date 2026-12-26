@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="300">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1021" />
+      <stop offset="50%" stop-color="#131b36" />
+      <stop offset="100%" stop-color="#0d1326" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#c084fc" />
+    </linearGradient>
+    <linearGradient id="flowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)" />
+
+  <!-- Subtle Grid -->
+  <g stroke="#1e293b" stroke-width="1" opacity="0.45">
+    <line x1="0" y1="60" x2="1200" y2="60" />
+    <line x1="0" y1="120" x2="1200" y2="120" />
+    <line x1="0" y1="180" x2="1200" y2="180" />
+    <line x1="0" y1="240" x2="1200" y2="240" />
+    <line x1="150" y1="0" x2="150" y2="300" />
+    <line x1="350" y1="0" x2="350" y2="300" />
+    <line x1="550" y1="0" x2="550" y2="300" />
+    <line x1="750" y1="0" x2="750" y2="300" />
+    <line x1="950" y1="0" x2="950" y2="300" />
+  </g>
+
+  <!-- Animated Background Data Flows -->
+  <g fill="none" stroke-width="2" opacity="0.6">
+    <path d="M -200 50 Q 300 10, 600 50 T 1400 50" stroke="url(#flowGrad)">
+      <animate attributeName="stroke-dashoffset" from="1600" to="0" dur="6s" repeatCount="indefinite" />
+    </path>
+    <path d="M -200 250 Q 300 290, 600 250 T 1400 250" stroke="url(#flowGrad)">
+      <animate attributeName="stroke-dashoffset" from="0" to="1600" dur="7s" repeatCount="indefinite" />
+    </path>
+  </g>
+
+  <!-- Animated Floating Nodes in Background -->
+  <g fill="#38bdf8" opacity="0.35">
+    <circle cx="110" cy="60" r="4">
+      <animate attributeName="cy" values="60;48;60" dur="4s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.2;0.7;0.2" dur="4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1080" cy="70" r="5" fill="#c084fc">
+      <animate attributeName="cy" values="70;85;70" dur="5s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.25;0.75;0.25" dur="5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="180" cy="240" r="4" fill="#818cf8">
+      <animate attributeName="cy" values="240;228;240" dur="4.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1020" cy="235" r="4" fill="#38bdf8">
+      <animate attributeName="cy" values="235;248;235" dur="3.8s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Foreground Backdrop Card for Crisp Readability -->
+  <rect x="80" y="55" width="1040" height="190" rx="14" fill="#0b1021" fill-opacity="0.82" stroke="url(#accentGrad)" stroke-width="1.5" />
+
+  <!-- Foreground Title & Subtitle -->
+  <text x="600" y="130" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#f8fafc" letter-spacing="0.5">
+    Awesome High-Performance Runtime &amp; Compiler
+  </text>
+  <text x="600" y="175" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#94a3b8">
+    AOT Native Compilers • Low-Pause GCs • Polyglot VMs • WebAssembly Runtimes
+  </text>
+  <rect x="460" y="200" width="280" height="4" rx="2" fill="url(#accentGrad)" />
+</svg>
